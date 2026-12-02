@@ -63,7 +63,7 @@
         <div class="content-column">
             <div class="packages-section">
                 <div class="packages-grid" id="packages-grid">
-                    {{ range $package := .Site.Data.index.packages }}
+                    {{ range $package := hugo.Data.index.packages }}
                     {{ partial "package-card.html" $package }}
                     {{ end }}
                 </div>
