@@ -1,0 +1,35 @@
+{
+    "name": "plotly_py",
+    "version": "1.0.0.0.1000",
+    "query": "com.plotly.plotly_py:1.0.0.0.1000-*",
+    "sources": [
+        {
+            "type": "oras",
+            "repo": "ghcr",
+            "rel": "artifacts/com/plotly/plotly_py",
+            "oci-ref": "ghcr.io/applied-systems-biology/jipipe/artifacts/com/plotly/plotly_py"
+        }
+    ],
+    "maintainer": {
+        "name": "Ruman Gerst",
+        "email": "ruman.gerst@leibniz-hki.de"
+    },
+    "tags": [
+        "1.0.0.0.1000-linux_amd64",
+        "1.0.0.0.1000-macos_amd64",
+        "1.0.0.0.1000-windows_amd64"
+    ],
+    "includes": {
+        "pip": [
+            "kaleido==1.5.0",
+            "plotly==6.6.0",
+            "numpy==2.5.4",
+            "pandas==3.1.1",
+            "scipy==1.18.1",
+            "choreographer==1.4.0"
+        ]
+    },
+    "description": "Plotly Python for JIPipe",
+    "homepage": "https://jipipe.hki-jena.de/",
+    "license": "BSD-3-Clause"
+}
