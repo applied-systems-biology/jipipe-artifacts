@@ -1,0 +1,29 @@
+{
+    "name": "dolphin",
+    "version": "0.2.0.1000",
+    "query": "com.github.lennartkoehler.dolphin:0.2.0.1000-*",
+    "sources": [
+        {
+            "type": "oras",
+            "repo": "ghcr",
+            "rel": "artifacts/com/github/lennartkoehler/dolphin",
+            "oci-ref": "ghcr.io/applied-systems-biology/jipipe/artifacts/com/github/lennartkoehler/dolphin"
+        }
+    ],
+    "maintainer": {
+        "name": "Max Obl\u00e4nder",
+        "email": "max.oblaender@leibniz-hki.de"
+    },
+    "tags": [
+        "0.2.0.1000-linux_amd64",
+        "0.2.0.1000-linux_amd64_gpu_cu130",
+        "0.2.0.1000-macos_arm64",
+        "0.2.0.1000-windows_amd64"
+    ],
+    "includes": {
+        "pip": []
+    },
+    "description": "Dolphin image deconvolution and point spread function generation CLI",
+    "homepage": "https://asb-git.hki-jena.de/lkoehler25/dolphin",
+    "license": "MIT"
+}
