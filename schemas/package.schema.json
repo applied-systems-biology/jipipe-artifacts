@@ -104,6 +104,28 @@
         }
       }
     },
+    "maintainers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "email"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Maintainer name"
+          },
+          "email": {
+            "type": "string",
+            "minLength": 1,
+            "format": "email",
+            "description": "Maintainer email address"
+          }
+        }
+      },
+      "description": "Full list of maintainers; the single 'maintainer' object mirrors the first entry for backward compatibility"
+    },
     "description": {
       "type": "string",
       "minLength": 1,
@@ -189,6 +211,10 @@
         "name": "maintainer name must be a non-empty string",
         "email": "maintainer email must be a valid email address"
       }
+    },
+    "maintainers": {
+      "minItems": "maintainers array must not be empty",
+      "items": "each maintainer must be an object with a non-empty name and a valid email address"
     },
     "sources.items": {
       "oneOf": "source must be either ORAS or HTTP type",
