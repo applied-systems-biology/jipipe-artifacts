@@ -1,0 +1,43 @@
+{
+    "name": "dolphin",
+    "version": "0.2.0.1000",
+    "query": "org.hkijena.dolphin:0.2.0.1000-*",
+    "sources": [
+        {
+            "type": "oras",
+            "repo": "ghcr",
+            "rel": "artifacts/org/hkijena/dolphin",
+            "oci-ref": "ghcr.io/applied-systems-biology/jipipe/artifacts/org/hkijena/dolphin"
+        }
+    ],
+    "maintainer": {
+        "name": "Christoph Manitz",
+        "email": "christoph.manitz@leibniz-hki.de"
+    },
+    "maintainers": [
+        {
+            "name": "Christoph Manitz",
+            "email": "christoph.manitz@leibniz-hki.de"
+        },
+        {
+            "name": "Lennart K\u00f6hler",
+            "email": "lennart.koehler@leibniz-hki.de"
+        },
+        {
+            "name": "Max Obl\u00e4nder",
+            "email": "max.oblaender@leibniz-hki.de"
+        }
+    ],
+    "tags": [
+        "0.2.0.1000-linux_amd64",
+        "0.2.0.1000-linux_amd64_gpu_cu130",
+        "0.2.0.1000-macos_arm64",
+        "0.2.0.1000-windows_amd64"
+    ],
+    "includes": {
+        "pip": []
+    },
+    "description": "Dolphin image deconvolution and point spread function generation CLI",
+    "homepage": "https://asb-git.hki-jena.de/lkoehler25/dolphin",
+    "license": "MIT"
+}
